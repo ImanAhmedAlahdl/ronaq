@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رونق أنثى | متجر الأزياء والإكسسوارات النسائية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html"><i class="fas fa-crown"></i> رونق أنثى</a>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="active"><i class="fas fa-home"></i> الرئيسية</a>
+                <a href="products.html"><i class="fas fa-tshirt"></i> المنتجات</a>
+                <a href="cart.html"><i class="fas fa-shopping-bag"></i> السلة <span class="cart-count">0</span></a>
+                <a href="contact.html"><i class="fas fa-user"></i> حسابي</a>
+            </div>
+            
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- قسم الهيرو -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>اكتشفي رونقك الخاص</h1>
+                <p>أحدث صيحات الموضة من أزياء، إكسسوارات وأحذية نسائية بأسعار تنافسية</p>
+                <a href="products.html" class="btn">تسوقي الآن</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="أزياء نسائية">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الفئات -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">تصفحي حسب الفئة</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="أزياء">
+                    <div class="category-info">
+                        <h3>الأزياء</h3>
+                        <a href="products.html?category=fashion">تسوقي الآن <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="إكسسوارات">
+                    <div class="category-info">
+                        <h3>الإكسسوارات</h3>
+                        <a href="products.html?category=accessories">تسوقي الآن <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="أحذية">
+                    <div class="category-info">
+                        <h3>الأحذية</h3>
+                        <a href="products.html?category=shoes">تسوقي الآن <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم العروض -->
+    <section class="offers">
+        <div class="container">
+            <h2 class="section-title">عروض خاصة</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-tag">خصم 30%</div>
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="عرض خاص">
+                    <div class="offer-info">
+                        <h3>مجموعة الصيف</h3>
+                        <p>خصم حتى 30% على جميع فساتين الصيف</p>
+                        <a href="products.html?category=fashion&offer=summer" class="btn-outline">استفيدي من العرض</a>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-tag">تخفيضات</div>
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="عرض خاص">
+                    <div class="offer-info">
+                        <h3>مجموعة الإكسسوارات</h3>
+                        <p>عروض مميزة على الإكسسوارات لمدة محدودة</p>
+                        <a href="products.html?category=accessories" class="btn-outline">استفيدي من العرض</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات المميزة -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">منتجات مميزة</h2>
+            <div class="products-grid" id="featuredProducts">
+                <!-- سيتم ملؤها بواسطة JavaScript -->
+            </div>
+            <div class="text-center">
+                <a href="products.html" class="btn">عرض جميع المنتجات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-crown"></i> رونق أنثى</h3>
+                    <p>متجرك المفضل للأزياء والإكسسوارات النسائية. نقدم أحدث صيحات الموضة بجودة عالية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="cart.html">السلة</a></li>
+                        <li><a href="contact.html">حسابي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>فئات المنتجات</h3>
+                    <ul>
+                        <li><a href="products.html?category=fashion">الأزياء</a></li>
+                        <li><a href="products.html?category=accessories">الإكسسوارات</a></li>
+                        <li><a href="products.html?category=shoes">الأحذية</a></li>
+                        <li><a href="products.html?offer=special">العروض الخاصة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>طرق الدفع</h3>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <p>نحن نضمن معاملات آمنة ومشفرة</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 رونق أنثى. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

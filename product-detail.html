@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فستان صيفي طويل | رونق أنثى</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html"><i class="fas fa-crown"></i> رونق أنثى</a>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+                <a href="products.html"><i class="fas fa-tshirt"></i> المنتجات</a>
+                <a href="cart.html"><i class="fas fa-shopping-bag"></i> السلة <span class="cart-count">0</span></a>
+                <a href="contact.html"><i class="fas fa-user"></i> حسابي</a>
+            </div>
+            
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- صفحة تفاصيل المنتج -->
+    <section class="product-page">
+        <div class="container">
+            <div class="product-detail">
+                <!-- معرض الصور -->
+                <div class="product-gallery">
+                    <div class="gallery-thumbs">
+                        <div class="thumb active" data-src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="فستان صيفي">
+                        </div>
+                        <div class="thumb" data-src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="فستان صيفي">
+                        </div>
+                        <div class="thumb" data-src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="فستان صيفي">
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-main">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="فستان صيفي طويل" id="mainProductImage">
+                    </div>
+                </div>
+                
+                <!-- تفاصيل المنتج -->
+                <div class="product-info">
+                    <div class="product-badge">الأكثر مبيعاً</div>
+                    <h1 class="product-title">فستان صيفي طويل</h1>
+                    <div class="product-price">
+                        <span class="current-price">89.99 ر.س</span>
+                        <span class="original-price">120.00 ر.س</span>
+                    </div>
+                    
+                    <div class="product-description">
+                        <p>فستان صيفي طويل أنيق مصمم من قماش خفيف وناعم، مثالي للخروجات الصيفية والمناسبات الخاصة. يتميز بتصميم عصري وأنثوي مع تفاصيل دقيقة تعكس الأناقة والجمال.</p>
+                        
+                        <h3>مميزات المنتج:</h3>
+                        <ul>
+                            <li>قماش قطني ناعم وخفيف الوزن</li>
+                            <li>تصميم مريح ومناسب لجميع المناسبات</li>
+                            <li>متوفر بعدة ألوان وأحجام</li>
+                            <li>سهل العناية والغسيل</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="size-options">
+                        <h3>اختر الحجم:</h3>
+                        <div class="size-buttons">
+                            <button class="size-btn active">XS</button>
+                            <button class="size-btn">S</button>
+                            <button class="size-btn">M</button>
+                            <button class="size-btn">L</button>
+                            <button class="size-btn">XL</button>
+                        </div>
+                    </div>
+                    
+                    <div class="color-options">
+                        <h3>اختر اللون:</h3>
+                        <div class="color-buttons">
+                            <button class="color-btn active" style="background-color: #d63384;"></button>
+                            <button class="color-btn" style="background-color: #0d6efd;"></button>
+                            <button class="color-btn" style="background-color: #198754;"></button>
+                            <button class="color-btn" style="background-color: #6f42c1;"></button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-quantity">
+                        <h3>الكمية:</h3>
+                        <div class="quantity-control">
+                            <button class="quantity-btn" id="decreaseQty">-</button>
+                            <span id="quantityValue">1</span>
+                            <button class="quantity-btn" id="increaseQty">+</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="btn" id="addToCartDetail"><i class="fas fa-shopping-bag"></i> أضيفي إلى السلة</button>
+                        <button class="btn-outline"><i class="far fa-heart"></i> أضيفي إلى المفضلة</button>
+                    </div>
+                    
+                    <div class="product-meta">
+                        <p><i class="fas fa-truck"></i> شحن سريع خلال 2-5 أيام عمل</p>
+                        <p><i class="fas fa-undo"></i> إرجاع مجاني خلال 14 يوم</p>
+                        <p><i class="fas fa-shield-alt"></i> ضمان الجودة والرضا</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- المنتجات ذات الصلة -->
+            <section class="related-products">
+                <h2 class="section-title">منتجات ذات صلة</h2>
+                <div class="products-grid" id="relatedProducts">
+                    <!-- سيتم ملؤها بواسطة JavaScript -->
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-crown"></i> رونق أنثى</h3>
+                    <p>متجرك المفضل للأزياء والإكسسوارات النسائية. نقدم أحدث صيحات الموضة بجودة عالية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="cart.html">السلة</a></li>
+                        <li><a href="contact.html">حسابي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>فئات المنتجات</h3>
+                    <ul>
+                        <li><a href="products.html?category=fashion">الأزياء</a></li>
+                        <li><a href="products.html?category=accessories">الإكسسوارات</a></li>
+                        <li><a href="products.html?category=shoes">الأحذية</a></li>
+                        <li><a href="products.html?offer=special">العروض الخاصة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>طرق الدفع</h3>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <p>نحن نضمن معاملات آمنة ومشفرة</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 رونق أنثى. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // تحميل المنتجات ذات الصلة
+            loadRelatedProducts();
+            
+            // التحكم في الكمية
+            const quantityValue = document.getElementById('quantityValue');
+            const decreaseBtn = document.getElementById('decreaseQty');
+            const increaseBtn = document.getElementById('increaseQty');
+            
+            decreaseBtn.addEventListener('click', function() {
+                let value = parseInt(quantityValue.textContent);
+                if (value > 1) {
+                    quantityValue.textContent = value - 1;
+                }
+            });
+            
+            increaseBtn.addEventListener('click', function() {
+                let value = parseInt(quantityValue.textContent);
+                quantityValue.textContent = value + 1;
+            });
+            
+            // أزرار الحجم
+            const sizeButtons = document.querySelectorAll('.size-btn');
+            sizeButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    sizeButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+            
+            // أزرار اللون
+            const colorButtons = document.querySelectorAll('.color-btn');
+            colorButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    colorButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+            
+            // زر إضافة إلى السلة
+            const addToCartBtn = document.getElementById('addToCartDetail');
+            addToCartBtn.addEventListener('click', function() {
+                const quantity = parseInt(quantityValue.textContent);
+                
+                // هنا يمكنك إضافة المنتج إلى السلة مع الكمية المحددة
+                alert(`تمت إضافة ${quantity} من المنتج إلى السلة`);
+                
+                // توجيه المستخدم إلى صفحة السلة
+                setTimeout(() => {
+                    window.location.href = 'cart.html';
+                }, 1500);
+            });
+        });
+        
+        function loadRelatedProducts() {
+            const relatedContainer = document.getElementById('relatedProducts');
+            if (!relatedContainer) return;
+            
+            // عرض 4 منتجات فقط (افتراضياً من فئة الأزياء)
+            const relatedProducts = [
+                {
+                    id: 4,
+                    name: "سروال جينز ضيق",
+                    category: "fashion",
+                    price: 65.00,
+                    originalPrice: 80.00,
+                    image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    badge: "جديد"
+                },
+                {
+                    id: 6,
+                    name: "بلوزة حريرية",
+                    category: "fashion",
+                    price: 55.00,
+                    originalPrice: 70.00,
+                    image: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    badge: ""
+                }
+            ];
+            
+            relatedContainer.innerHTML = '';
+            
+            relatedProducts.forEach(product => {
+                const card = document.createElement('div');
+                card.className = 'product-card';
+                card.setAttribute('data-id', product.id);
+                card.setAttribute('data-category', product.category);
+                
+                const badgeHTML = product.badge ? `<div class="product-badge">${product.badge}</div>` : '';
+                
+                const originalPriceHTML = product.originalPrice > product.price 
+                    ? `<span class="original-price">${product.originalPrice} ر.س</span>` 
+                    : '';
+                
+                card.innerHTML = `
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}">
+                        ${badgeHTML}
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">${product.name}</h3>
+                        <div class="product-price">
+                            <span class="current-price">${product.price} ر.س</span>
+                            ${originalPriceHTML}
+                        </div>
+                        <button class="add-to-cart" data-id="${product.id}">أضيفي إلى السلة</button>
+                    </div>
+                `;
+                
+                relatedContainer.appendChild(card);
+            });
+        }
+    </script>
+</body>
+</html>

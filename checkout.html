@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إتمام الشراء | رونق أنثى</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html"><i class="fas fa-crown"></i> رونق أنثى</a>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+                <a href="products.html"><i class="fas fa-tshirt"></i> المنتجات</a>
+                <a href="cart.html"><i class="fas fa-shopping-bag"></i> السلة <span class="cart-count">0</span></a>
+                <a href="contact.html"><i class="fas fa-user"></i> حسابي</a>
+            </div>
+            
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- صفحة الدفع -->
+    <section class="checkout-page">
+        <div class="container">
+            <h1 class="section-title">إتمام الشراء</h1>
+            
+            <div class="checkout-container">
+                <!-- معلومات العميل والشحن -->
+                <div class="checkout-form">
+                    <h2>معلومات الشحن</h2>
+                    
+                    <form id="checkoutForm">
+                        <div class="form-group">
+                            <label for="fullName">الاسم الكامل *</label>
+                            <input type="text" id="fullName" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني *</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف *</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="address">العنوان *</label>
+                            <input type="text" id="address" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="city">المدينة *</label>
+                            <select id="city" class="form-control" required>
+                                <option value="">اختر المدينة</option>
+                                <option value="riyadh">الرياض</option>
+                                <option value="jeddah">جدة</option>
+                                <option value="dammam">الدمام</option>
+                                <option value="makkah">مكة المكرمة</option>
+                                <option value="medina">المدينة المنورة</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="notes">ملاحظات إضافية (اختياري)</label>
+                            <textarea id="notes" class="form-control" rows="3"></textarea>
+                        </div>
+                        
+                        <h2>طريقة الشحن</h2>
+                        
+                        <div class="shipping-method">
+                            <div class="shipping-option">
+                                <input type="radio" id="standardShipping" name="shipping" value="standard" checked>
+                                <label for="standardShipping">
+                                    <span>الشحن العادي</span>
+                                    <span>25 ر.س</span>
+                                    <small>التوصيل خلال 3-5 أيام عمل</small>
+                                </label>
+                            </div>
+                            
+                            <div class="shipping-option">
+                                <input type="radio" id="expressShipping" name="shipping" value="express">
+                                <label for="expressShipping">
+                                    <span>الشحن السريع</span>
+                                    <span>50 ر.س</span>
+                                    <small>التوصيل خلال 1-2 أيام عمل</small>
+                                </label>
+                            </div>
+                            
+                            <div class="shipping-option">
+                                <input type="radio" id="freeShipping" name="shipping" value="free">
+                                <label for="freeShipping">
+                                    <span>شحن مجاني</span>
+                                    <span>0 ر.س</span>
+                                    <small>للطلبات فوق 200 ر.س، التوصيل خلال 5-7 أيام عمل</small>
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- ملخص الطلب وطرق الدفع -->
+                <div class="order-summary">
+                    <h2>ملخص الطلب</h2>
+                    
+                    <div class="order-details" id="orderSummary">
+                        <!-- سيتم ملؤها بواسطة JavaScript -->
+                    </div>
+                    
+                    <h2>طريقة الدفع</h2>
+                    
+                    <div class="payment-method">
+                        <div class="payment-option active">
+                            <input type="radio" id="creditCard" name="payment" value="card" checked>
+                            <label for="creditCard">
+                                <i class="fab fa-cc-visa"></i>
+                                <span>بطاقة ائتمان/خصم</span>
+                            </label>
+                        </div>
+                        
+                        <div class="payment-option">
+                            <input type="radio" id="paypal" name="payment" value="paypal">
+                            <label for="paypal">
+                                <i class="fab fa-cc-paypal"></i>
+                                <span>PayPal</span>
+                            </label>
+                        </div>
+                        
+                        <div class="payment-option">
+                            <input type="radio" id="cod" name="payment" value="cod">
+                            <label for="cod">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <span>الدفع عند الاستلام</span>
+                            </label>
+                        </div>
+                        
+                        <!-- تفاصيل بطاقة الائتمان (تظهر فقط عند اختيار بطاقة ائتمان) -->
+                        <div class="card-details" id="cardDetails">
+                            <div class="form-group">
+                                <label for="cardNumber">رقم البطاقة</label>
+                                <input type="text" id="cardNumber" class="form-control" placeholder="1234 5678 9012 3456">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiryDate">تاريخ الانتهاء</label>
+                                    <input type="text" id="expiryDate" class="form-control" placeholder="MM/YY">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="cvv">رمز الأمان (CVV)</label>
+                                    <input type="text" id="cvv" class="form-control" placeholder="123">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cardName">اسم حامل البطاقة</label>
+                                <input type="text" id="cardName" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="terms">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">أوافق على <a href="#">الشروط والأحكام</a> وسياسة الخصوصية</label>
+                    </div>
+                    
+                    <button class="btn" id="placeOrder">تأكيد الطلب</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-crown"></i> رونق أنثى</h3>
+                    <p>متجرك المفضل للأزياء والإكسسوارات النسائية. نقدم أحدث صيحات الموضة بجودة عالية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="cart.html">السلة</a></li>
+                        <li><a href="contact.html">حسابي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>فئات المنتجات</h3>
+                    <ul>
+                        <li><a href="products.html?category=fashion">الأزياء</a></li>
+                        <li><a href="products.html?category=accessories">الإكسسوارات</a></li>
+                        <li><a href="products.html?category=shoes">الأحذية</a></li>
+                        <li><a href="products.html?offer=special">العروض الخاصة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>طرق الدفع</h3>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <p>نحن نضمن معاملات آمنة ومشفرة</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 رونق أنثى. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // تحديث ملخص الطلب
+            updateOrderSummary();
+            
+            // التحكم في ظهور تفاصيل بطاقة الائتمان
+            const paymentOptions = document.querySelectorAll('input[name="payment"]');
+            const cardDetails = document.getElementById('cardDetails');
+            
+            paymentOptions.forEach(option => {
+                option.addEventListener('change', function() {
+                    if (this.value === 'card') {
+                        cardDetails.style.display = 'block';
+                    } else {
+                        cardDetails.style.display = 'none';
+                    }
+                });
+            });
+            
+            // زر تأكيد الطلب
+            const placeOrderBtn = document.getElementById('placeOrder');
+            placeOrderBtn.addEventListener('click', function() {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                if (cart.length === 0) {
+                    alert('سلة التسوق فارغة. الرجاء إضافة منتجات قبل إتمام الشراء.');
+                    return;
+                }
+                
+                // التحقق من صحة النموذج
+                const form = document.getElementById('checkoutForm');
+                if (!form.checkValidity()) {
+                    alert('الرجاء ملء جميع الحقول المطلوبة بشكل صحيح.');
+                    return;
+                }
+                
+                // تأكيد الطلب
+                if (confirm('هل أنت متأكد من تأكيد الطلب؟')) {
+                    // هنا يمكنك إرسال البيانات إلى الخادم
+                    alert('تم تأكيد طلبك بنجاح! سيتم التواصل معك قريباً.');
+                    
+                    // تفريغ السلة
+                    localStorage.removeItem('cart');
+                    
+                    // توجيه المستخدم إلى الصفحة الرئيسية
+                    setTimeout(() => {
+                        window.location.href = 'index.html';
+                    }, 2000);
+                }
+            });
+        });
+        
+        function updateOrderSummary() {
+            const orderSummary = document.getElementById('orderSummary');
+            if (!orderSummary) return;
+            
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            
+            if (cart.length === 0) {
+                orderSummary.innerHTML = '<p>سلة التسوق فارغة</p>';
+                return;
+            }
+            
+            let subtotal = 0;
+            let itemsHtml = '';
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+                
+                itemsHtml += `
+                    <div class="order-item">
+                        <span>${item.name} × ${item.quantity}</span>
+                        <span>${itemTotal.toFixed(2)} ر.س</span>
+                    </div>
+                `;
+            });
+            
+            // حساب الشحن (لنفترض 25 ريال، مجاني إذا كان المجموع فوق 200)
+            const shipping = subtotal > 200 ? 0 : 25;
+            const total = subtotal + shipping;
+            
+            orderSummary.innerHTML = `
+                <div class="order-items">
+                    ${itemsHtml}
+                </div>
+                <div class="order-totals">
+                    <div class="total-row">
+                        <span>المجموع الفرعي</span>
+                        <span>${subtotal.toFixed(2)} ر.س</span>
+                    </div>
+                    <div class="total-row">
+                        <span>الشحن</span>
+                        <span>${shipping === 0 ? 'مجاني' : shipping + ' ر.س'}</span>
+                    </div>
+                    <div class="total-row grand-total">
+                        <span>المجموع الكلي</span>
+                        <span>${total.toFixed(2)} ر.س</span>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
